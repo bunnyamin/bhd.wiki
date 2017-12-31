@@ -1,2 +1,2 @@
-CPU (Central Processing Unit)
+# CPU (Central Processing Unit)
 
