@@ -1,1 +1,1 @@
-Welcome to the bhd wiki!
+Welcome to the [bhd](https://github.com/bunnyamin/bhd) wiki!
