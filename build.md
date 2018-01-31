@@ -1,0 +1,37 @@
+# design
+## functional requirement
+What is the intended purpose of the computer system?
+
+| function | example | comment
+| -------- | ------- | -------
+| high CPU | server, workstation
+| many threads | application, games
+| high I/O | server
+| high GPU | games, workstation
+
+## component selection
+What to considering when selecting the computer components?
+* The [functional requirement](#functional-requirement) should determine which component or components are the main features and subsequently expands or restricts the choice of other components.
+
+| component | influences or is influenced by
+| --------- | ------------------------------
+| [case](case) | [cooler system](cooler), [GPU](gpu), [motherboard](motherboard), [RAM](ram)
+| [cooler system](cooler) | [case](case), [CPU](cpu)
+| [motherboard](motherboard) | [case](case), [cooler system](cooler), [CPU](cpu), [GPU](gpu), [RAM](ram)
+| [CPU](cpu) | [cooler system](cooler), [GPU](gpu), [motherboard](motherboard), [RAM](ram)
+
+## component effect
+What effects to consider from the components?
+
+| component | effect | control
+| --------- | ------ | -------
+| [CPU](cpu) | TDP | [cooler system](cooler), [case](case)
+
+# note
+| item | property | comment
+| ---- | -------- | -------
+| anti-static bags | conductive on the outside | Careful handling anti-static bags anti-static bags around electronic components.
+
+# troubleshooting
+## powering up the computer
+### the fan spins then computer shuts down

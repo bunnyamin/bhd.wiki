@@ -1,1 +1,3 @@
 # fan
+# CPU
+# CASE
