@@ -33,5 +33,7 @@ What effects to consider from the components?
 | anti-static bags | conductive on the outside | Careful handling anti-static bags anti-static bags around electronic components.
 
 # troubleshooting
-## powering up the computer
-### the fan spins then computer shuts down
+| event | error | cause | consequence | remedy
+| ----- | ----- | ----- | ----------- | ------
+| powering up the computer | the fan spins for a second then the computer shuts down | unknown | computer does not power up | ...
+
