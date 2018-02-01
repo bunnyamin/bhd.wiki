@@ -15,10 +15,10 @@ What to considering when selecting the computer components?
 
 | component | influences or is influenced by
 | --------- | ------------------------------
-| [case](case) | [cooler system](cooler), [GPU](gpu), [motherboard](motherboard), [RAM](ram)
+| [case](case) | [cooler system](cooler), [GPU](gpu), [motherboard](motherboard), [memory](memory)
 | [cooler system](cooler) | [case](case), [CPU](cpu)
-| [motherboard](motherboard) | [case](case), [cooler system](cooler), [CPU](cpu), [GPU](gpu), [RAM](ram)
-| [CPU](cpu) | [cooler system](cooler), [GPU](gpu), [motherboard](motherboard), [RAM](ram)
+| [motherboard](motherboard) | [case](case), [cooler system](cooler), [CPU](cpu), [GPU](gpu), [memory](memory)
+| [CPU](cpu) | [cooler system](cooler), [GPU](gpu), [motherboard](motherboard), [memory](memory)
 
 ## component effect
 What effects to consider from the components?
