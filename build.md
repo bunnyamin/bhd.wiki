@@ -35,5 +35,5 @@ What effects to consider from the components?
 # troubleshooting
 | event | error | cause | consequence | remedy
 | ----- | ----- | ----- | ----------- | ------
-| powering up the computer | the fan spins for a second then the computer shuts down | unknown | computer does not power up |1. Try a different fan<br/>2. Remove all memory and restart.<br/>2.1. Re-insert a memory and restart. Repeat until all memory are tested.<br/>3. Try a different CPU.
+| powering up the computer | the fan spins for a second then the computer shuts down | unknown | computer does not power up |1. Try a different fan.<br/>2. Remove all memory and restart.<br/>2.1. Re-insert a memory and restart. Repeat until all memory are tested.<br/>3. Try a different CPU.
 
