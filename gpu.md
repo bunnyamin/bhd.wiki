@@ -10,6 +10,7 @@ A GPU can be integrated or separate but connectable with a component. An integra
 | feature | comment
 | ------- | -------
 | AA (Anti-Aliasing) |
+| HDR (High-Dynamic Range) |
 | MSAA (Multi-Sample AA)
 | NVIDIA FXAA
 
